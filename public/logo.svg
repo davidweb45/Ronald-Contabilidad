@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" role="img" aria-label="RC">
+  <title>RC — Contador Público</title>
+  <!-- Monograma RC -->
+  <g fill="#271F8C" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-weight="700">
+    <text x="4" y="165" font-size="200">R</text>
+    <text x="96" y="165" font-size="200">C</text>
+  </g>
+  <!-- Barras de crecimiento -->
+  <g fill="#271F8C">
+    <rect x="86" y="120" width="14" height="48" />
+    <rect x="105" y="132" width="14" height="36" />
+  </g>
+  <!-- Flecha ascendente -->
+  <path
+    d="M8 172 C 46 172, 96 150, 132 104 L 118 96 L 160 78 L 156 124 L 143 116 C 104 168, 52 182, 8 180 Z"
+    fill="#FED501"
+  />
+</svg>

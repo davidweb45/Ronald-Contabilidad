@@ -1,0 +1,329 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "RC, Contador Público Ronald Contabilidad Contador Público · Asesoría y Consultoría" [ref=e5] [cursor=pointer]:
+        - /url: "#inicio"
+        - img "RC, Contador Público" [ref=e6]:
+          - generic [ref=e7]:
+            - generic [ref=e8]: R
+            - generic [ref=e9]: C
+        - generic [ref=e14]:
+          - strong [ref=e15]: Ronald Contabilidad
+          - generic [ref=e16]: Contador Público · Asesoría y Consultoría
+      - navigation [ref=e17]:
+        - link "Inicio" [ref=e18] [cursor=pointer]:
+          - /url: "#inicio"
+        - link "Sobre mí" [ref=e19] [cursor=pointer]:
+          - /url: "#sobre-mi"
+        - link "Servicios" [ref=e20] [cursor=pointer]:
+          - /url: "#servicios"
+        - link "Testimonios" [ref=e21] [cursor=pointer]:
+          - /url: "#testimonios"
+        - link "Contacto" [ref=e22] [cursor=pointer]:
+          - /url: "#contacto"
+        - link "Agenda tu cita" [ref=e23] [cursor=pointer]:
+          - /url: https://wa.me/573000000000?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quisiera%20agendar%20una%20asesor%C3%ADa%20contable.
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - heading "Si quieres que el 2026 sea el año en que tus números por fin estén claros…" [level=1] [ref=e28]
+          - paragraph [ref=e29]:
+            - text: Estás en el lugar donde un Contador Público te ayuda a ordenar tus finanzas, pagar lo justo en impuestos y decidir con un sistema
+            - strong [ref=e30]: claro
+            - text: que convierte tus cuentas en tranquilidad.
+          - link "Contacta con mi equipo" [ref=e31] [cursor=pointer]:
+            - /url: https://wa.me/573017710188?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quisiera%20agendar%20una%20asesor%C3%ADa%20contable.
+        - img "Ronald Contreras, Contador Público" [ref=e35]
+      - generic [ref=e36]:
+        - generic [ref=e37]: "Hemos ayudado a:"
+        - list [ref=e38]:
+          - listitem [ref=e39]: Empresas ·
+          - listitem [ref=e40]: Independientes ·
+          - listitem [ref=e41]: Emprendedores ·
+          - listitem [ref=e42]: Comercios ·
+          - listitem [ref=e43]: Familias
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e47]: Sobre mí
+        - heading "Contador profesional" [level=2] [ref=e442]
+        - paragraph [ref=e49]: Más de una década ayudando a empresas y personas a entender sus finanzas, cumplir con la norma y tomar decisiones con información confiable.
+      - generic [ref=e50]:
+        - complementary [ref=e51]:
+          - img "Ronald Contreras, Contador Público" [ref=e53]
+          - heading "Ronald Contreras" [level=3] [ref=e443]
+          - paragraph [ref=e444]: Contador Público
+          - link "Contactar" [ref=e445] [cursor=pointer]:
+            - /url: https://wa.me/573000000000?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quisiera%20agendar%20una%20asesor%C3%ADa%20contable.
+        - generic [ref=e74]:
+          - list [ref=e446]:
+            - listitem [ref=e447]:
+              - generic [ref=e450]: Tarjeta profesional vigente — Junta Central de Contadores
+            - listitem [ref=e451]:
+              - generic [ref=e454]: Especialista en Gerencia Tributaria
+            - listitem [ref=e455]:
+              - generic [ref=e458]: Certificación en Normas Internacionales (NIIF para pymes)
+            - listitem [ref=e459]:
+              - generic [ref=e462]: Actualización permanente en normativa DIAN
+          - heading "Así trabajo contigo" [level=3] [ref=e463]
+          - list [ref=e464]:
+            - listitem [ref=e465]:
+              - generic [ref=e466]: "1"
+              - generic [ref=e467]:
+                - strong [ref=e468]: Entiendo tu situación
+                - paragraph [ref=e469]: Empezamos con un diagnóstico claro de tus finanzas, tus obligaciones y tus metas, sin tecnicismos innecesarios.
+            - listitem [ref=e470]:
+              - generic [ref=e471]: "2"
+              - generic [ref=e472]:
+                - strong [ref=e473]: Ordeno tus números
+                - paragraph [ref=e474]: Pongo al día tu contabilidad, organizo la información y me aseguro de que cada cifra tenga respaldo.
+            - listitem [ref=e475]:
+              - generic [ref=e476]: "3"
+              - generic [ref=e477]:
+                - strong [ref=e478]: Te ayudo a decidir
+                - paragraph [ref=e479]: Recibes informes claros y acompañamiento continuo para tomar mejores decisiones y pagar lo justo en impuestos.
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]: Servicios
+        - heading "Seis formas de poner tus finanzas en orden" [level=2] [ref=e96]
+        - paragraph [ref=e97]: Desde una asesoría puntual hasta el acompañamiento integral de tu empresa o tu patrimonio familiar. Cada servicio se adapta al tamaño y al momento de tu negocio.
+      - generic [ref=e98]:
+        - article [ref=e99]:
+          - heading "Asesorías" [level=3] [ref=e105]
+          - paragraph [ref=e106]: Acompañamiento puntual para resolver dudas contables, tributarias y financieras de tu negocio.
+          - list [ref=e107]:
+            - listitem [ref=e108]:
+              - generic [ref=e111]: Diagnóstico contable inicial
+            - listitem [ref=e112]:
+              - generic [ref=e115]: Respuesta a requerimientos DIAN
+            - listitem [ref=e116]:
+              - generic [ref=e119]: Acompañamiento en decisiones del día a día
+          - link "Solicitar este servicio" [ref=e120] [cursor=pointer]:
+            - /url: "#contacto"
+        - article [ref=e123]:
+          - heading "Consultoría" [level=3] [ref=e127]
+          - paragraph [ref=e128]: Análisis a profundidad de tu operación para optimizar procesos, costos y estructura contable.
+          - list [ref=e129]:
+            - listitem [ref=e130]:
+              - generic [ref=e133]: Diagnóstico integral de la empresa
+            - listitem [ref=e134]:
+              - generic [ref=e137]: Reestructuración de procesos contables
+            - listitem [ref=e138]:
+              - generic [ref=e141]: Informes gerenciales y KPIs
+          - link "Solicitar este servicio" [ref=e142] [cursor=pointer]:
+            - /url: "#contacto"
+        - article [ref=e145]:
+          - heading "Planeación Financiera" [level=3] [ref=e150]
+          - paragraph [ref=e151]: "Construimos el plan que ordena tus finanzas: flujo de caja, presupuesto y metas de crecimiento."
+          - list [ref=e152]:
+            - listitem [ref=e153]:
+              - generic [ref=e156]: Presupuesto y flujo de caja proyectado
+            - listitem [ref=e157]:
+              - generic [ref=e160]: Análisis de rentabilidad por línea
+            - listitem [ref=e161]:
+              - generic [ref=e164]: Estrategia de inversión y ahorro
+          - link "Solicitar este servicio" [ref=e165] [cursor=pointer]:
+            - /url: "#contacto"
+        - article [ref=e168]:
+          - heading "Planeación Tributaria" [level=3] [ref=e173]
+          - paragraph [ref=e174]: Estrategias legales para reducir la carga fiscal y cumplir a tiempo con todas tus obligaciones.
+          - list [ref=e175]:
+            - listitem [ref=e176]:
+              - generic [ref=e179]: Proyección de impuestos del año
+            - listitem [ref=e180]:
+              - generic [ref=e183]: Aprovechamiento de beneficios tributarios
+            - listitem [ref=e184]:
+              - generic [ref=e187]: Calendario y cumplimiento oportuno
+          - link "Solicitar este servicio" [ref=e188] [cursor=pointer]:
+            - /url: "#contacto"
+        - article [ref=e191]:
+          - heading "Planeación Patrimonial" [level=3] [ref=e196]
+          - paragraph [ref=e197]: Protegemos y organizamos tu patrimonio personal y familiar con visión de largo plazo.
+          - list [ref=e198]:
+            - listitem [ref=e199]:
+              - generic [ref=e202]: Estructuración y protección de activos
+            - listitem [ref=e203]:
+              - generic [ref=e206]: Sucesión y relevo generacional
+            - listitem [ref=e207]:
+              - generic [ref=e210]: Optimización del patrimonio declarado
+          - link "Solicitar este servicio" [ref=e211] [cursor=pointer]:
+            - /url: "#contacto"
+        - article [ref=e214]:
+          - heading "Capacitaciones y Talleres" [level=3] [ref=e219]
+          - paragraph [ref=e220]: Formación práctica para equipos, emprendedores y empresas que quieren entender sus números.
+          - list [ref=e221]:
+            - listitem [ref=e222]:
+              - generic [ref=e225]: Talleres a la medida para tu equipo
+            - listitem [ref=e226]:
+              - generic [ref=e229]: Charlas de finanzas para emprendedores
+            - listitem [ref=e230]:
+              - generic [ref=e233]: Actualización en normativa vigente
+          - link "Solicitar este servicio" [ref=e234] [cursor=pointer]:
+            - /url: "#contacto"
+      - generic [ref=e237]:
+        - generic [ref=e238]:
+          - heading "¿No sabes cuál servicio necesitas?" [level=3] [ref=e239]
+          - paragraph [ref=e240]: Cuéntame tu caso en una llamada corta y te digo con claridad por dónde empezar. Sin compromiso.
+        - link "Hablemos por WhatsApp" [ref=e241] [cursor=pointer]:
+          - /url: https://wa.me/573000000000?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quisiera%20agendar%20una%20asesor%C3%ADa%20contable.
+    - generic [ref=e245]:
+      - generic [ref=e246]:
+        - generic [ref=e247]: Testimonios
+        - heading "Casos de éxito" [level=2] [ref=e248]
+        - paragraph [ref=e249]: Resultados reales de clientes que pasaron del desorden contable a decisiones respaldadas en cifras.
+      - generic [ref=e250]:
+        - figure [ref=e251]:
+          - generic "5 de 5 estrellas" [ref=e252]
+          - blockquote [ref=e263]: Llegué con tres años de contabilidad atrasada y una sanción encima. En seis meses quedamos al día y hoy sé exactamente cuánto gana mi negocio.
+          - generic [ref=e264]:
+            - strong [ref=e265]: Marcela R.
+            - text: Fundadora, tienda de decoración
+        - figure [ref=e266]:
+          - generic "5 de 5 estrellas" [ref=e267]
+          - blockquote [ref=e278]: La planeación tributaria nos ahorró una cifra que no imaginábamos, todo dentro de la ley. Los informes mensuales cambiaron nuestra forma de decidir.
+          - generic [ref=e279]:
+            - strong [ref=e280]: Andrés G.
+            - text: Gerente, empresa de logística
+        - figure [ref=e281]:
+          - generic "5 de 5 estrellas" [ref=e282]
+          - blockquote [ref=e293]: Nos ayudó a ordenar el patrimonio familiar y dejar todo claro para la siguiente generación. Explica de una forma que cualquiera entiende.
+          - generic [ref=e294]:
+            - strong [ref=e295]: Familia Duarte
+            - text: Planeación patrimonial
+    - generic [ref=e297]:
+      - generic [ref=e298]:
+        - generic [ref=e299]: Contacto
+        - heading "Agendemos tu primera consulta" [level=2] [ref=e300]
+        - paragraph [ref=e301]: Escríbeme por el canal que prefieras. Reviso cada mensaje personalmente y respondo en menos de 24 horas hábiles.
+        - list [ref=e302]:
+          - listitem [ref=e303]:
+            - link "contacto@ronaldcontabilidad.com" [ref=e307] [cursor=pointer]:
+              - /url: mailto:contacto@ronaldcontabilidad.com
+          - listitem [ref=e308]:
+            - link "+57 300 000 0000" [ref=e311] [cursor=pointer]:
+              - /url: tel:+573000000000
+          - listitem [ref=e312]:
+            - generic [ref=e316]: Lunes a viernes, 8:00 a.m. – 6:00 p.m.
+          - listitem [ref=e317]:
+            - generic [ref=e321]: Bogotá, Colombia
+        - generic [ref=e322]:
+          - link [ref=e323] [cursor=pointer]:
+            - /url: https://wa.me/573000000000?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quisiera%20agendar%20una%20asesor%C3%ADa%20contable.
+            - generic [ref=e327]:
+              - strong [ref=e328]: WhatsApp
+              - text: Respuesta inmediata
+          - link [ref=e329] [cursor=pointer]:
+            - /url: https://calendly.com/
+            - generic [ref=e333]:
+              - strong [ref=e334]: Agendamiento de citas
+              - text: Elige día y hora disponible
+        - generic [ref=e335]:
+          - generic [ref=e336]: "Sígueme:"
+          - link "Instagram" [ref=e337] [cursor=pointer]:
+            - /url: https://instagram.com/
+          - link "TikTok" [ref=e338] [cursor=pointer]:
+            - /url: https://tiktok.com/
+          - link "Facebook" [ref=e339] [cursor=pointer]:
+            - /url: https://facebook.com/
+          - link "LinkedIn" [ref=e340] [cursor=pointer]:
+            - /url: https://linkedin.com/
+      - generic [ref=e341]:
+        - heading "Formulario de contacto" [level=3] [ref=e342]
+        - generic [ref=e343]:
+          - text: Nombre completo
+          - textbox "Nombre completo" [ref=e344]:
+            - /placeholder: Tu nombre
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - text: Correo electrónico
+            - textbox "Correo electrónico" [ref=e347]:
+              - /placeholder: tucorreo@dominio.com
+          - generic [ref=e348]:
+            - text: Teléfono
+            - textbox "Teléfono" [ref=e349]:
+              - /placeholder: 300 000 0000
+        - generic [ref=e350]:
+          - text: Servicio de interés
+          - combobox "Servicio de interés" [ref=e351]:
+            - option "Selecciona una opción" [selected]
+            - option "Asesorías"
+            - option "Consultoría"
+            - option "Planeación Financiera"
+            - option "Planeación Tributaria"
+            - option "Planeación Patrimonial"
+            - option "Capacitaciones y Talleres"
+            - option "Otro / No estoy seguro"
+        - generic [ref=e352]:
+          - text: Cuéntame tu caso
+          - textbox "Cuéntame tu caso" [ref=e353]:
+            - /placeholder: Describe brevemente tu situación actual
+        - generic [ref=e354]:
+          - checkbox "Autorizo el tratamiento de mis datos personales conforme a la Política de Privacidad ." [ref=e355]
+          - generic [ref=e356]:
+            - text: Autorizo el tratamiento de mis datos personales conforme a la
+            - button "Política de Privacidad" [ref=e357] [cursor=pointer]
+            - text: .
+        - button "Enviar mensaje" [ref=e358] [cursor=pointer]
+  - contentinfo [ref=e361]:
+    - generic [ref=e362]:
+      - generic [ref=e363]:
+        - img "RC, Contador Público" [ref=e364]:
+          - generic [ref=e365]:
+            - generic [ref=e366]: R
+            - generic [ref=e367]: C
+        - paragraph [ref=e372]: Ronald Contabilidad
+        - paragraph [ref=e373]: Contador Público · Asesoría y Consultoría
+        - paragraph [ref=e374]: NIT 000.000.000-0
+      - navigation [ref=e375]:
+        - heading "Navegación" [level=4] [ref=e376]
+        - link "Inicio" [ref=e377] [cursor=pointer]:
+          - /url: "#inicio"
+        - link "Sobre mí" [ref=e378] [cursor=pointer]:
+          - /url: "#sobre-mi"
+        - link "Servicios" [ref=e379] [cursor=pointer]:
+          - /url: "#servicios"
+        - link "Testimonios" [ref=e380] [cursor=pointer]:
+          - /url: "#testimonios"
+        - link "Contacto" [ref=e381] [cursor=pointer]:
+          - /url: "#contacto"
+      - navigation [ref=e382]:
+        - heading "Servicios" [level=4] [ref=e383]
+        - link "Asesorías" [ref=e384] [cursor=pointer]:
+          - /url: "#asesorias"
+        - link "Consultoría" [ref=e385] [cursor=pointer]:
+          - /url: "#consultoria"
+        - link "Planeación Financiera" [ref=e386] [cursor=pointer]:
+          - /url: "#planeacion-financiera"
+        - link "Planeación Tributaria" [ref=e387] [cursor=pointer]:
+          - /url: "#planeacion-tributaria"
+        - link "Planeación Patrimonial" [ref=e388] [cursor=pointer]:
+          - /url: "#planeacion-patrimonial"
+        - link "Capacitaciones y Talleres" [ref=e389] [cursor=pointer]:
+          - /url: "#capacitaciones-talleres"
+      - generic [ref=e390]:
+        - heading "Contacto" [level=4] [ref=e391]
+        - link "contacto@ronaldcontabilidad.com" [ref=e392] [cursor=pointer]:
+          - /url: mailto:contacto@ronaldcontabilidad.com
+        - link "+57 300 000 0000" [ref=e396] [cursor=pointer]:
+          - /url: tel:+573000000000
+        - generic [ref=e399]: Bogotá, Colombia
+        - generic [ref=e403]:
+          - link "Instagram" [ref=e404] [cursor=pointer]:
+            - /url: https://instagram.com/
+          - link "TikTok" [ref=e405] [cursor=pointer]:
+            - /url: https://tiktok.com/
+          - link "Facebook" [ref=e406] [cursor=pointer]:
+            - /url: https://facebook.com/
+    - generic [ref=e408]:
+      - paragraph [ref=e409]:
+        - strong [ref=e410]: Aviso legal.
+        - text: La información publicada en este sitio es de carácter general e informativo y no constituye asesoría contable, tributaria o legal aplicable a un caso particular. Los servicios se prestan bajo propuesta y contrato individual. Datos personales tratados conforme a la Ley 1581 de 2012.
+      - generic [ref=e411]:
+        - button "Aviso Legal" [ref=e412] [cursor=pointer]
+        - generic [ref=e413]: ·
+        - button "Términos y Condiciones" [ref=e414] [cursor=pointer]
+        - generic [ref=e415]: ·
+        - button "Política de Privacidad" [ref=e416] [cursor=pointer]
+    - generic [ref=e417]: © 2026 Ronald Contabilidad. Todos los derechos reservados.
+  - link "Escribir por WhatsApp" [ref=e419] [cursor=pointer]:
+    - /url: https://wa.me/573000000000?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quisiera%20agendar%20una%20asesor%C3%ADa%20contable.

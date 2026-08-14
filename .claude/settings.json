@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_evaluate",
+      "Bash(rm -f check.png check-m.png check-m2.png final-m.png)",
+      "Bash(rm -rf .playwright-mcp)",
+      "Bash(rm -f d.png d2.png dm.png)",
+      "Bash(rm -f sobre.png sobre2.png sobre3.png sobre-m.png)",
+      "Bash(rm -f check.png)",
+      "Bash(rm -f c.png c2.png)",
+      "mcp__playwright__browser_close"
+    ]
+  }
+}
