@@ -1,5 +1,5 @@
 import Icono from './Iconos.jsx'
-import { empresa, mensajeWhatsapp } from '../data/site.js'
+import { empresa, mensajeWhatsapp, whatsappPrincipal } from '../data/site.js'
 
 const ayudadoA = [
   'Empresas',
@@ -9,7 +9,7 @@ const ayudadoA = [
   'Familias',
 ]
 
-export default function Hero() {
+export default function Hero({ children }) {
   return (
     <section id="inicio" className="hero">
       {/* Formas geométricas decorativas detrás de la foto */}
@@ -21,6 +21,7 @@ export default function Hero() {
 
       <div className="contenedor hero__inner">
         <div className="hero__texto">
+          {children ?? (<>
           <h1>
             Si quieres que el <span className="resaltado">2026</span> sea el año en
             que tus números por fin estén claros…
@@ -30,10 +31,11 @@ export default function Hero() {
             pagar lo justo en impuestos y decidir con un sistema{' '}
             <strong>claro</strong> que convierte tus cuentas en tranquilidad.
           </p>
+          </>)}
 
           <a
             className="btn btn--crema btn--lg"
-            href={`https://wa.me/${+573017710188}?text=${mensajeWhatsapp}`}
+            href={`https://wa.me/${whatsappPrincipal}?text=${mensajeWhatsapp}`}
             target="_blank"
             rel="noreferrer"
           >

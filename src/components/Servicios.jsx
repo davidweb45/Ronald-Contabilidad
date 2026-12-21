@@ -31,6 +31,11 @@ export default function Servicios() {
                   </li>
                 ))}
               </ul>
+              {s.id === 'consultoria' && (
+                <a className="servicio__enlace" href="/contador-para-pymes/">
+                  Contabilidad para pymes <Icono nombre="flecha" size={18} />
+                </a>
+              )}
               <a className="servicio__enlace" href="#contacto">
                 Solicitar este servicio <Icono nombre="flecha" size={18} />
               </a>

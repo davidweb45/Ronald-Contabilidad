@@ -4,8 +4,8 @@ import Icono from './Iconos.jsx'
 import { empresa, mensajeWhatsapp } from '../data/site.js'
 
 const enlaces = [
-  { href: '#inicio', texto: 'Inicio' },
-  { href: '#sobre-mi', texto: 'Sobre mí' },
+  { href: '/#inicio', texto: 'Inicio' },
+  { href: '/#sobre-mi', texto: 'Sobre mí' },
   { href: '#servicios', texto: 'Servicios' },
   { href: '#testimonios', texto: 'Testimonios' },
   { href: '#contacto', texto: 'Contacto' },
@@ -32,7 +32,7 @@ export default function Navbar() {
   return (
     <header className={`nav ${scrolled ? 'nav--fijo' : ''}`}>
       <div className="contenedor nav__inner">
-        <a href="#inicio" className="nav__marca" onClick={() => setAbierto(false)}>
+        <a href="/#inicio" className="nav__marca" onClick={() => setAbierto(false)}>
           <Logo size={42} />
           <span className="nav__marca-texto">
             <strong>{empresa.nombre}</strong>

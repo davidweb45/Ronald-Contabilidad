@@ -1,5 +1,8 @@
 // Datos editables del sitio. Cambia aquí los textos y datos de contacto.
 
+export const esPyme = /^\/contador-para-pymes(?:\/index\.html|\/)?$/.test(window.location.pathname)
+export const whatsappPrincipal = '573017710188'
+
 export const empresa = {
   nombre: 'Ronald Contabilidad',
   iniciales: 'RC',
@@ -8,8 +11,8 @@ export const empresa = {
   nit: '000.000.000-0',
   ciudad: 'Bogotá, Colombia',
   email: 'contacto@ronaldcontabilidad.com',
-  telefono: '+57 300 000 0000',
-  whatsapp: '573000000000', // solo dígitos, con indicativo del país
+  telefono: esPyme ? '+' + whatsappPrincipal : '+57 300 000 0000',
+  whatsapp: esPyme ? whatsappPrincipal : '573000000000', // solo dígitos, con indicativo del país
   horario: 'Lunes a viernes, 8:00 a.m. – 6:00 p.m.',
   agendaUrl: 'https://calendly.com/', // reemplaza por tu enlace de agendamiento
   redes: {
@@ -21,7 +24,7 @@ export const empresa = {
 }
 
 export const mensajeWhatsapp = encodeURIComponent(
-  'Hola, vengo de la página web y quisiera agendar una asesoría contable.'
+  esPyme ? 'Hola, quisiera cotizar el acompañamiento contable para mi pyme.' : 'Hola, vengo de la página web y quisiera agendar una asesoría contable.'
 )
 
 export const servicios = [

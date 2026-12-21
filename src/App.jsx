@@ -1,5 +1,6 @@
 import { useCallback, useState } from 'react'
 import Navbar from './components/Navbar.jsx'
+import Pymes from './components/Pymes.jsx'
 import Hero from './components/Hero.jsx'
 import SobreMi from './components/SobreMi.jsx'
 import Servicios from './components/Servicios.jsx'
@@ -8,7 +9,7 @@ import Contacto from './components/Contacto.jsx'
 import Footer from './components/Footer.jsx'
 import ModalLegal from './components/ModalLegal.jsx'
 import Icono from './components/Iconos.jsx'
-import { empresa, mensajeWhatsapp } from './data/site.js'
+import { empresa, mensajeWhatsapp, esPyme } from './data/site.js'
 
 export default function App() {
   const [legalAbierto, setLegalAbierto] = useState(null)
@@ -19,9 +20,13 @@ export default function App() {
     <>
       <Navbar />
       <main>
-        <Hero />
-        <SobreMi />
-        <Servicios />
+        {esPyme ? <Pymes /> : (
+          <>
+            <Hero />
+            <SobreMi />
+            <Servicios />
+          </>
+        )}
         <Testimonios />
         <Contacto onAbrirLegal={abrirLegal} />
       </main>

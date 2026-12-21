@@ -17,8 +17,8 @@ export default function Footer({ onAbrirLegal }) {
 
         <nav className="pie__col">
           <h4>Navegación</h4>
-          <a href="#inicio">Inicio</a>
-          <a href="#sobre-mi">Sobre mí</a>
+          <a href="/#inicio">Inicio</a>
+          <a href="/#sobre-mi">Sobre mí</a>
           <a href="#servicios">Servicios</a>
           <a href="#testimonios">Testimonios</a>
           <a href="#contacto">Contacto</a>
@@ -26,8 +26,9 @@ export default function Footer({ onAbrirLegal }) {
 
         <nav className="pie__col">
           <h4>Servicios</h4>
+          <a href="/contador-para-pymes/">Contabilidad para pymes</a>
           {servicios.map((s) => (
-            <a key={s.id} href={`#${s.id}`}>
+            <a key={s.id} href={`/#${s.id}`}>
               {s.titulo}
             </a>
           ))}
